@@ -1,0 +1,10 @@
+From: Support Microsoft <support@office-alert-mail.com>
+Reply-To: verify-account@proton.me
+Subject: URGENT - votre boite mail sera suspendue
+Authentication-Results: mx.local; spf=fail smtp.mailfrom=office-alert-mail.com; dkim=none; dmarc=fail
+
+Bonjour,
+
+Votre compte va être désactivé aujourd'hui.
+Cliquez immédiatement ici pour vérifier votre compte : https://bit.ly/4test-link
+Merci de confirmer votre mot de passe pour éviter la suspension.

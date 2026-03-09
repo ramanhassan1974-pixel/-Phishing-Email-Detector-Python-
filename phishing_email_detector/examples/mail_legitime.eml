@@ -1,0 +1,8 @@
+From: Secrétariat <secretariat@entreprise.ch>
+Subject: Réunion de service mardi
+Authentication-Results: mx.local; spf=pass smtp.mailfrom=entreprise.ch; dkim=pass; dmarc=pass
+
+Bonjour,
+
+La réunion d'équipe aura lieu mardi à 10h en salle B.
+Merci d'apporter le compte rendu.
